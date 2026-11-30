@@ -31,4 +31,4 @@ TypeScript · React · Next.js · Node.js · PostgreSQL / Supabase · Swift / Sw
 
 ### Contact
 
-[LinkedIn](LINKEDIN_URL)
+[LinkedIn](https://www.linkedin.com/in/semih-gen%C3%A7er-19603b221/)
