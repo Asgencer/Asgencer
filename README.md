@@ -8,7 +8,7 @@ I build software for businesses I know from the inside. As general manager of a 
 
 | | |
 |---|---|
-| **[Onurlu Retail Platform](https://github.com/Asgencer/onurlu-retail-platform)** | Production ERP for a multi-store retail group. Next.js, TypeScript, Supabase Postgres. ~300k lines, 400+ API routes, a role × page × action permission matrix and a merge gate of 8,000+ checks. *(showcase, code private)* |
+| **[Onurlu Retail Platform](https://github.com/Asgencer/onurlu-retail-platform)** | Production platform for a business group: Bosch appliance, furniture and Karaca stores, residential construction (pricing engine, payment plans, sales showroom) and the public website. Next.js, TypeScript, Supabase Postgres. ~300k lines, 400+ API routes, a role × page × action permission matrix and a merge gate of 8,000+ checks. *(showcase, code private)* |
 | **[iOS Cold Start Benchmark](https://github.com/Asgencer/ios-cold-start-benchmark)** | My MSc thesis apps: four SwiftUI and React Native (New Architecture) apps that split a cold start into phases, from the kernel creating the process to the first layout pass. |
 | **[Tayfa: Game Night](https://github.com/Asgencer/tayfa-party-games)** | Eight real-time party games for friends on their own phones: Imposter, a quiz with 6,500+ questions, King, Okey 101 and more. Plain JavaScript and Firebase. [Play it](https://tayfa77.vercel.app). *(showcase, code private)* |
 | **[Foodie](https://github.com/Asgencer/Foodie)** | My BSc graduation project at Boğaziçi University: swipe dishes like on a dating app, and a neural network learns the ingredients you like to recommend recipes (Edamam API). |
@@ -19,7 +19,7 @@ TypeScript · React · Next.js · Node.js · PostgreSQL / Supabase · Swift / Sw
 
 ### Experience
 
-- **General Manager**, Onurlu Group · 2023 – 2026. Grew the Bosch store network from 2 to 6 stores, added furniture and Karaca lines, team of 52; built and ran the group's ERP.
+- **General Manager**, Onurlu Group · 2023 – 2026. Grew the Bosch store network from 2 to 6 stores, added furniture and Karaca lines, team of 52; built and ran the platform the whole group runs on, from store sales to construction and the website.
 - **Founder**, Gençer Gaming · 2020 – 2023. Custom gaming PCs sold across Türkiye; authorised reseller for ASUS, MSI, Gigabyte, AMD and others.
 - **Mobile Developer**, TCM Bilişim · 2018 – 2019. iOS and cross-platform apps with Swift and React Native.
 - **Intern**, Microsoft Türkiye · 2017. Built an internal MVC web application for the PFE and SAM teams.
